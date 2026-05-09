@@ -1,0 +1,2 @@
+[preprocess]
+command = "python3 pwn"
